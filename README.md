@@ -179,3 +179,12 @@ explicit confirmation, without waiting for controller/profile assignment.
 Only that shutdown payload is newly compiled; the original controller ELF is
 checksum-pinned. Existing running helpers are not replaced. No automatic
 retry follows an ambiguous transfer. Physical shutdown remains device-test-only.
+
+## License
+
+The code written for PS5 Pad (the iOS app in `app/`, the build and packaging scripts, the tests and the documentation) is under the [MIT license](LICENSE).
+
+Parts of this repository come from other projects and keep their own licenses:
+- `service/` derives from [leolobato/ps5-mcp](https://github.com/leolobato/ps5-mcp) and stays under [AGPL-3.0](service/LICENSE). The prebuilt helper ELF in `service/prebuilt/` is built from it.
+- `experiments/keyboard-probe/third_party/` holds code from [ProsperoSunshine](https://github.com/Darkatek7/ProsperoSunshine) under GPL-3.0-only (see `experiments/keyboard-probe/THIRD_PARTY.txt`).
+- The Kodi logo is Kodi's trademark and artwork (see `app/assets/KodiLogo-source.txt`).
